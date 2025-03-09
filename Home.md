@@ -1,6 +1,6 @@
 Welcome to the BlitzenEngine0 wiki!
 
-# **Rendering:**
+# **Rendering**
 
 **GLTF**:
 ***
